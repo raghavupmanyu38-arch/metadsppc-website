@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="M.A.P. — performance marketing, paid media and conversion rate optimisation.">
+<title>M.A.P. — Media Ads Performance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Kalam:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box} :root{--bg:#10110f;--panel:#191b18;--panel2:#20231f;--ink:#f4f3ed;--muted:#a2a69a;--line:#ffffff20;--accent:#e6a15b;--orange:#ff795e;--blue:#70a9f5;--display:"Space Grotesk",sans-serif;--body:"DM Sans",sans-serif;--mono:"DM Mono",monospace;color-scheme:dark}html[data-theme="light"]{--bg:#f3f1e9;--panel:#fffdf6;--panel2:#e9e8df;--ink:#191b17;--muted:#666b60;--line:#17191625;--accent:#bd7137;--orange:#e85e43;--blue:#397bd0;color-scheme:light}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);transition:background .25s,color .25s;overflow-x:hidden}.noise{position:fixed;inset:0;z-index:10;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}a{color:inherit;text-decoration:none}.shell{width:min(1160px,90%);margin:auto}.site-header{height:78px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(16px);z-index:8}.logo{font:700 26px var(--display);letter-spacing:-2px;white-space:nowrap}.logo span{color:var(--orange)}.logo small{font:9px var(--mono);letter-spacing:.08em;color:var(--muted);border-left:1px solid var(--line);padding-left:11px;margin-left:10px}nav{display:flex;align-items:center;gap:28px;font-size:12px;font-weight:600;color:var(--muted)}nav a:hover{color:var(--ink)}.nav-cta{padding:11px 16px;border:1px solid var(--line);color:var(--ink)}.header-actions{display:flex;align-items:center;gap:12px}.theme-toggle{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:10px 12px;border-radius:30px;font:11px var(--body);cursor:pointer}.theme-icon{font-size:15px;margin-right:7px}.menu-toggle{display:none;background:none;border:0;color:var(--ink);font-size:22px}.eyebrow,.micro,.visual-top,.visual-foot,.dash-head,.metric small,.card-top,.funnel-label,.illustrative,.form-heading,.form-note,footer{font:10px var(--mono);letter-spacing:.07em}.eyebrow{color:var(--muted)}.eyebrow i{display:inline-block;width:7px;height:7px;background:var(--accent);border-radius:50%;margin-right:9px}.hero{padding:35px 0 65px}.hero>.eyebrow{display:flex;justify-content:space-between}.hero-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:7%;align-items:center;padding:64px 0 28px}.micro{color:var(--accent);margin-bottom:20px}.hero h1{font:600 clamp(60px,8vw,100px)/.91 var(--display);letter-spacing:-.085em;margin:0}.hero h1 em{font-style:normal;color:var(--accent)}.hero-lead{font-size:16px;line-height:1.75;color:var(--muted);max-width:430px;margin:28px 0}.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:space-between;gap:35px;padding:15px 18px;font-size:12px;font-weight:700;border:0;cursor:pointer}.button b{font-size:18px}.primary{background:var(--accent);color:#21170f}.text-link{font-size:12px;border-bottom:1px solid var(--line);padding-bottom:5px}.hero-proof{border-top:1px solid var(--line);margin-top:55px;padding-top:15px;display:flex;justify-content:space-between;gap:10px;color:var(--muted);font:9px var(--mono);letter-spacing:.08em}.hero-visual{position:relative;padding:16px;background:var(--panel);border:1px solid var(--line);box-shadow:0 25px 80px #0003;transform:rotate(.6deg)}.visual-top,.visual-foot{display:flex;justify-content:space-between;color:var(--muted);font-size:8px}.live-dot{color:var(--accent)}.dash-window{margin:15px 0;background:#111510;border:1px solid #ffffff25;color:#f3f4ed;overflow:hidden}.dash-head{padding:11px 13px;background:#252d3a;display:flex;justify-content:space-between;color:#b4bfd0;font-size:8px}.dots{color:#ff795e;letter-spacing:2px}.dash-body{display:grid;grid-template-columns:35px 1fr;min-height:285px}.dash-side{background:#1b2330;border-right:1px solid #ffffff15;display:flex;align-items:center;flex-direction:column;gap:17px;padding:15px 0;color:#e6a15b}.dash-side i{width:12px;height:12px;border:1px solid #66758b;border-radius:3px}.dash-main{padding:16px}.dash-title{font:600 12px var(--body);display:flex;justify-content:space-between}.dash-title small,.dash-stats small,.chart small{font:8px var(--mono);color:#9aa8bb}.dash-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:15px 0}.dash-stats>div{background:#242a35;padding:10px}.dash-stats small,.dash-stats b,.dash-stats em{display:block}.dash-stats b{font:600 19px var(--display);margin:5px 0}.dash-stats em{font:8px var(--mono);color:#e6a15b}.chart{border:1px solid #ffffff18;padding:10px}.chart-label{display:flex;justify-content:space-between;color:#edf1f7;font-size:9px}.chart svg{width:100%;height:120px;margin-top:5px}.chart-legend{display:flex;gap:15px;color:#9da598;font:8px var(--mono);padding-top:9px}.chart-legend span:last-child{margin-left:auto}.chart-legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px}.green{background:#e6a15b}.blue{background:#70a9f5}.float-card{position:absolute;right:-27px;bottom:60px;background:var(--accent);color:#21170f;padding:13px 16px;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px #0004;transform:rotate(-4deg)}.float-card>span{font-size:25px}.float-card b,.float-card small{display:block}.float-card b{font:700 11px var(--display)}.float-card small{font-size:9px}.visual-foot{padding:4px 0 0}.metrics{display:grid;grid-template-columns:1.25fr repeat(3,1fr);gap:20px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-top:30px;padding-bottom:27px;position:relative}.metric-intro p{font-size:12px;line-height:1.6;color:var(--muted);max-width:230px}.metric b{font:600 clamp(34px,4vw,48px) var(--display);letter-spacing:-.07em}.metric b span{color:var(--accent)}.metric small{display:block;color:var(--muted);font-size:8px;margin-top:5px}.metric-note{grid-column:2/5;margin:0;color:var(--muted);font:9px var(--mono)}.section{padding-top:115px;padding-bottom:115px}.section-heading{display:grid;grid-template-columns:.7fr 1.5fr .8fr;gap:25px;align-items:end;margin-bottom:48px}.section-heading h2,.method-grid h2,.cro-intro h2,.proof-grid h2,.contact-copy h2{font:600 clamp(43px,6vw,70px)/.98 var(--display);letter-spacing:-.075em;margin:0}.section-heading h2 em,.cro-intro h2 em,.contact-copy h2 em{font-style:normal;color:var(--accent)}.section-heading>p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service-card{padding:22px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;min-height:535px;transition:transform .25s,border-color .25s}.service-card:hover{transform:translateY(-6px);border-color:var(--accent)}.card-top{display:flex;justify-content:space-between;color:var(--muted);font-size:8px}.mini-icon{font-size:19px;color:var(--accent)}.vector-meta,.google-vector,.cro-vector{height:155px;margin:23px 0;background:var(--panel2);position:relative;overflow:hidden;border:1px solid var(--line)}.vector-meta{display:grid;place-items:center;background:radial-gradient(circle at center,color-mix(in srgb,var(--orange) 20%,var(--panel2)),var(--panel2) 65%)}.social-orbit{font-size:82px;color:#ff8b75;text-shadow:0 0 30px #ff795e55}.bubble{position:absolute;padding:5px 8px;border:1px solid var(--line);background:var(--panel);font:8px var(--mono)}.b1{top:17px;left:17px}.b2{top:22px;right:14px;color:var(--blue)}.b3{bottom:15px;left:38%;color:var(--accent)}.vector-arrow{position:absolute;right:35%;bottom:25%;font-size:24px;color:var(--accent)}.google-vector{padding:17px;background:linear-gradient(135deg,#1c2631,#1d211f)}.searchbar{background:#f5f5f2;color:#454a47;border-radius:4px;padding:8px;font-size:9px;display:flex;gap:9px;align-items:center}.searchbar b{margin-left:auto;color:#4285f4}.search-result{margin-top:14px;background:#f7f7f3;padding:10px;color:#232722;display:flex;flex-direction:column;gap:6px;max-width:85%;box-shadow:8px 8px 0 #70a9f533}.search-result small{font:7px var(--mono);color:#47835a}.search-result b{font-size:11px;color:#2866aa}.search-result span{font-size:8px;color:#666}.google-bars{position:absolute;right:16px;bottom:15px;display:flex;gap:4px;align-items:end}.google-bars i{width:7px;background:#70a9f5;height:20px}.google-bars i:nth-child(2n){height:32px;background:#f5bf58}.google-bars i:nth-child(3n){height:14px;background:#72bf8a}.cro-vector{display:grid;place-items:center}.page-wire{width:130px;height:125px;background:var(--bg);border:1px solid var(--muted);padding:8px;position:relative;transform:rotate(-5deg)}.wire-nav{height:7px;border-bottom:1px solid var(--muted)}.wire-hero{padding:10px 5px;display:flex;flex-direction:column;gap:5px}.wire-hero i{height:13px;width:80%;background:var(--accent)}.wire-hero b{height:4px;width:65%;background:var(--muted)}.wire-hero span{height:4px;width:85%;background:var(--muted)}.wire-hero em{height:10px;width:35%;background:var(--orange)}.wire-row{display:flex;gap:5px}.wire-row i{height:25px;flex:1;background:var(--panel2);border:1px solid var(--line)}.heat{position:absolute;right:10px;top:28px;width:28px;height:38px;border-radius:50%;background:#ff795e77;filter:blur(8px)}.audit-tag{position:absolute;right:12px;top:28px;background:var(--accent);color:#18200f;padding:6px;font:8px var(--mono);transform:rotate(5deg)}.audit-circle{position:absolute;left:20px;bottom:18px;color:var(--orange);font-size:27px}.service-card h3{font:600 25px var(--display);letter-spacing:-.05em;margin:0 0 10px}.service-card>p{font-size:12px;line-height:1.7;color:var(--muted);margin:0 0 14px}.service-card ul{padding-left:16px;margin:0 0 20px;color:var(--muted);font-size:11px;line-height:2}.card-link{font-size:11px;font-weight:700;margin-top:auto;color:var(--accent)}.dark-band{background:var(--panel);padding:105px 0}.method-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:center}.method-grid h2{margin:30px 0 20px}.method-grid>div:first-child>p{max-width:370px;color:var(--muted);font-size:14px;line-height:1.8;margin-bottom:30px}.outline{border:1px solid var(--line);color:var(--ink);background:transparent}.journey{padding:25px;background:var(--bg);border:1px solid var(--line)}.journey-step{display:grid;grid-template-columns:30px 42px 1fr auto;gap:13px;align-items:center;padding:13px;border:1px solid var(--line);background:var(--panel);border-radius:3px}.journey-step>span{font:10px var(--mono);color:var(--muted)}.journey-icon{width:38px;height:38px;display:grid;place-items:center;background:var(--panel2);color:var(--accent);font-size:22px}.journey-step b,.journey-step small{display:block}.journey-step b{font:600 11px var(--display)}.journey-step small{font-size:9px;color:var(--muted);margin-top:4px}.journey-step em{font:8px var(--mono);font-style:normal;color:var(--muted)}.journey-connector{text-align:center;color:var(--accent);font:8px var(--mono);letter-spacing:.1em;padding:10px}.outcome{border-color:var(--accent)}.cro-section{padding-top:120px}.cro-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:10%;align-items:end;margin:35px 0 50px}.cro-intro h2{font-size:clamp(50px,7vw,82px)}.cro-intro>div p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 17px}.cro-intro>div b{color:var(--ink)}.cro-intro .text-link{display:inline-block;margin-top:12px;color:var(--accent)}.cro-explainer{display:grid;grid-template-columns:1fr 1fr;gap:18px}.funnel-panel{padding:25px;background:var(--panel);border:1px solid var(--line)}.funnel-label{color:var(--muted);margin-bottom:23px}.funnel-row{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:12px;padding:13px;background:var(--panel2);border:1px solid var(--line)}.funnel-icon{font-size:20px;color:var(--accent)}.funnel-row b,.funnel-row small{display:block}.funnel-row b{font-size:11px}.funnel-row small{font-size:9px;color:var(--muted);margin-top:4px}.funnel-row strong{font:600 16px var(--display)}.funnel-down{text-align:center;color:var(--muted);font-size:14px;padding:6px}.friction{border-color:#ff795e88}.friction .funnel-icon{color:var(--orange)}.final{border-color:var(--accent)}.illustrative{display:block;color:var(--muted);font-size:8px;margin-top:15px}.cro-copy{padding:25px;background:var(--panel);border:1px solid var(--line)}.cro-copy h3{font:600 24px var(--display);letter-spacing:-.05em;margin:0 0 12px}.cro-copy>p{font-size:12px;line-height:1.7;color:var(--muted);margin-bottom:20px}.insight{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:13px 0;border-top:1px solid var(--line)}.insight>span{font:10px var(--mono);color:var(--accent)}.insight b,.insight small{display:block}.insight b{font-size:11px}.insight small{font-size:10px;line-height:1.5;color:var(--muted);margin-top:4px}.cro-callout{margin-top:18px;padding:22px 25px;background:var(--accent);color:#171c11;display:flex;align-items:center;gap:25px}.cro-callout span{font:9px var(--mono);white-space:nowrap}.cro-callout b{font:600 17px var(--display);flex:1}.cro-callout a{font-size:11px;font-weight:700;border-bottom:1px solid #171c1166;padding-bottom:4px;white-space:nowrap}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.process-grid article{padding:19px;background:var(--panel);border:1px solid var(--line)}.process-grid small{font:9px var(--mono);color:var(--muted)}.process-art{height:110px;display:grid;place-items:center;margin:15px 0;background:var(--panel2);font-size:60px;color:var(--accent)}.nodes{position:relative}.nodes span{font-size:24px;color:var(--orange)}.cursor{position:relative;color:var(--blue)}.cursor i{position:absolute;width:30px;height:30px;border:1px solid var(--orange);border-radius:50%;right:25%;top:20%}.cursor i:last-child{right:45%;top:55%;width:15px;height:15px}.bars{display:flex;align-items:end;gap:8px;padding:25px}.bars i{width:18px;background:var(--accent);height:35%}.bars i:nth-child(2){height:65%;background:var(--blue)}.bars i:nth-child(3){height:48%;background:var(--orange)}.bars i:nth-child(4){height:90%;background:var(--accent)}.process-grid h3{font:600 16px var(--display);margin:0 0 8px}.process-grid p{font-size:11px;line-height:1.65;color:var(--muted);margin:0}.proof-band{background:var(--panel);padding:80px 0}.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.proof-grid h2{margin-top:20px}.proof-grid>p{font-size:14px;line-height:1.8;color:var(--muted);max-width:460px}.proof-stats{grid-column:1/3;display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:23px;font:10px var(--mono);color:var(--muted)}.proof-stats b{color:var(--accent)}.proof-stats strong{color:var(--accent)}.faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:8%}.faq .section-heading{display:block;margin:0}.faq .section-heading h2{margin-top:30px}.faq-grid details{border-bottom:1px solid var(--line);padding:18px 0}.faq-grid details:first-child{border-top:1px solid var(--line)}.faq-grid summary{cursor:pointer;list-style:none;font:600 14px var(--display);display:flex;justify-content:space-between;gap:20px}.faq-grid summary::-webkit-details-marker{display:none}.faq-grid summary:after{content:"+";color:var(--accent);font:20px var(--body)}.faq-grid details[open] summary:after{content:"−"}.faq-grid p{font-size:12px;line-height:1.75;color:var(--muted);max-width:600px}.contact-section{background:var(--panel);padding:105px 0}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;align-items:start}.contact-copy h2{font-size:clamp(54px,7vw,82px);margin:35px 0 22px}.contact-copy>p{font-size:14px;line-height:1.8;color:var(--muted);max-width:360px}.contact-aside{display:flex;gap:13px;align-items:center;margin-top:45px}.contact-aside>span{font-size:27px;color:var(--accent)}.contact-aside b,.contact-aside small{display:block}.contact-aside b{font-size:11px}.contact-aside small{font-size:10px;color:var(--muted);margin-top:5px}.lead-form{background:var(--bg);border:1px solid var(--line);padding:27px}.form-heading{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:18px}.form-heading span{color:var(--muted);font-size:8px}.lead-form label{display:block;font:10px var(--mono);color:var(--muted);margin-bottom:15px;letter-spacing:.02em}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.lead-form input:not([type=checkbox]),.lead-form select,.lead-form textarea{display:block;width:100%;margin-top:7px;padding:12px 11px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:12px var(--body);border-radius:0;outline:none}.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{border-color:var(--accent)}.lead-form textarea{resize:vertical}.consent{display:flex!important;align-items:flex-start;gap:9px;font:10px var(--body)!important}.consent input{accent-color:var(--accent);margin:0}.submit{width:100%;margin-top:3px}.form-note{font-size:8px;line-height:1.6;color:var(--muted);letter-spacing:0;margin:12px 0 0}footer{padding:25px 5%;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:8px;border-top:1px solid var(--line)}footer .logo{color:var(--ink);font-size:22px}footer b{color:var(--ink)}@media(max-width:900px){nav{gap:14px}.hero-grid{gap:4%}.section-heading{grid-template-columns:.5fr 1.2fr .8fr}.service-card{padding:17px}.method-grid{gap:5%}.process-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.site-header{height:68px;padding:0 5%}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);padding:25px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu-toggle{display:block}.theme-label{display:none}.hero{padding-top:25px}.hero>.eyebrow span{display:none}.hero-grid{grid-template-columns:1fr;padding:45px 0 20px;gap:45px}.hero h1{font-size:clamp(60px,16vw,88px)}.hero-lead{font-size:14px}.hero-proof{margin-top:35px}.hero-visual{margin-right:8px}.float-card{right:-12px;bottom:40px}.dash-body{min-height:250px}.dash-stats b{font-size:15px}.chart svg{height:90px}.metrics{grid-template-columns:repeat(3,1fr);gap:14px;padding:25px 0}.metric-intro{grid-column:1/4}.metric-intro p{max-width:none}.metric b{font-size:34px}.metric small{font-size:7px}.metric-note{grid-column:1/4;line-height:1.5}.section{padding:80px 0}.section-heading{display:block}.section-heading h2{font-size:52px;margin:24px 0 16px}.section-heading>p{max-width:380px}.service-grid{grid-template-columns:1fr}.service-card{min-height:0;padding:22px}.vector-meta,.google-vector,.cro-vector{height:160px}.dark-band{padding:80px 0}.method-grid{grid-template-columns:1fr;gap:45px}.method-grid h2{font-size:54px}.journey{padding:13px}.journey-step{grid-template-columns:22px 35px 1fr;gap:9px;padding:10px}.journey-step em{display:none}.journey-icon{width:33px;height:33px}.cro-intro{grid-template-columns:1fr;gap:22px;margin:28px 0 35px}.cro-intro h2{font-size:clamp(50px,13vw,70px)}.cro-explainer{grid-template-columns:1fr}.cro-callout{align-items:flex-start;flex-direction:column;gap:12px}.cro-callout b{font-size:17px}.process-grid{grid-template-columns:1fr 1fr;gap:9px}.process-grid article{padding:13px}.process-art{height:90px}.process-grid h3{font-size:14px}.proof-band{padding:70px 0}.proof-grid{grid-template-columns:1fr}.proof-stats{grid-column:1;flex-wrap:wrap;justify-content:flex-start}.faq{grid-template-columns:1fr;gap:35px}.faq .section-heading h2{margin:20px 0}.contact-section{padding:80px 0}.contact-grid{grid-template-columns:1fr;gap:40px}.contact-copy h2{font-size:65px;margin:25px 0 15px}.lead-form{padding:19px}.form-row{grid-template-columns:1fr;gap:0}footer{gap:14px;flex-wrap:wrap}footer span:nth-child(2){display:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+/* Balanced Meta + Google channel dashboard */
+.channel-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0 9px}
+.channel-card{background:#242a35;border:1px solid #ffffff1c;padding:10px;min-width:0}
+.channel-head{display:flex;align-items:center;gap:6px;color:#f3f4ed;font:9px var(--mono);letter-spacing:.04em}
+.channel-head small{margin-left:auto;color:#9da598;font-size:7px}
+.meta-mark{font:700 23px Arial;color:#7ca9ff;line-height:1}
+.google-mark{display:flex;gap:1px;align-items:center;width:20px;height:18px}
+.google-mark i{display:block;width:5px;border-radius:5px;height:13px;background:#70a9f5}
+.google-mark i:nth-child(2){height:17px;background:#f5bf58}
+.google-mark i:nth-child(3){height:10px;background:#72bf8a}
+.channel-kpis{display:grid;grid-template-columns:1fr 1fr;gap:9px 5px;margin-top:12px}
+.channel-kpis small{display:block;font:7px var(--mono);color:#9da598}
+.channel-kpis b{display:block;font:600 15px var(--display);color:#f3f4ed;margin-top:3px}
+.channel-foot{display:flex;justify-content:space-between;border-top:1px solid #ffffff19;padding-top:8px;margin-top:10px;font:7px var(--mono);color:#aab29f}
+.channel-foot b{color:#e6a15b;font-size:9px}
+.dash-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:9px 0}
+.dash-summary>div{background:#293027;padding:8px}
+.dash-summary small{display:block;font:7px var(--mono);color:#9da598}
+.dash-summary b{display:block;font:600 15px var(--display);color:#f3f4ed;margin-top:4px}
+@media(max-width:700px){.channel-grid{gap:6px}.channel-card{padding:7px}.channel-kpis b{font-size:13px}.channel-head{font-size:8px}.channel-head small{font-size:6px}.dash-summary b{font-size:13px}}
+
+/* M.A.P. visual refresh — premium paid-media palette */
+:root{--accent:#e6a15b;--orange:#f08a68;--blue:#6e9fe6}
+html[data-theme="light"]{--accent:#bd7137;--orange:#d66c4d;--blue:#397bd0}
+.meta-card{border-top:2px solid #6e9fe6!important}
+.google-card{border-top:2px solid #e6a15b!important}
+.meta-mark{color:#6e9fe6!important}
+.google-mark{filter:saturate(.85)}
+
+.channel-focus{padding:24px 13px 22px;min-height:100px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.channel-focus b{font:600 15px var(--display);color:#f3f4ed}
+.channel-focus span{font:9px var(--mono);color:#aeb8c8;line-height:1.6}
+.channel-foot{border-top:1px solid #ffffff18;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;font:8px var(--mono);color:#aeb8c8}
+.dash-summary>div{min-width:0}
+.dash-summary b{font-size:12px!important;line-height:1.3}
+.journey-flow{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:26px 8px;color:#edf1f7;font:9px var(--mono);flex-wrap:wrap}
+.journey-flow span{padding:11px 12px;background:#242a35;border:1px solid #ffffff20;border-radius:3px}
+.journey-flow span:last-child{background:#e6a15b;color:#21170f;border-color:#e6a15b}
+.journey-flow i{color:#e6a15b;font-style:normal}
+@media(max-width:650px){.journey-flow{justify-content:center}.journey-flow span{padding:9px}}
+
+
+/* M.A.P. — editorial media studio art direction */
+:root{--accent:#e6a15b;--orange:#ee876b;--blue:#719bd8}
+html[data-theme="light"]{--accent:#bd7137;--orange:#d86f55;--blue:#397bd0}
+.hero-composition{padding:0;background:transparent;border:0;box-shadow:none;transform:none;min-height:440px}
+.creative-stage{position:relative;height:410px;overflow:hidden;background:linear-gradient(135deg,#1b2431,#232c3b 48%,#34313a);color:#f4f3ed;border-radius:2px}
+.orbit{position:absolute;border:1px solid #ffffff22;border-radius:50%;transform:rotate(-22deg)}
+.orbit-one{width:430px;height:190px;left:40px;top:90px}.orbit-two{width:330px;height:280px;left:105px;top:55px}
+.creative-note{position:absolute;padding:19px 20px;width:190px;min-height:180px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 22px 45px #0004;transition:transform .35s}
+.creative-note:hover{transform:translateY(-9px) rotate(0deg)}
+.note-meta{left:9%;top:58px;background:#d9e7f9;color:#1c2d46;transform:rotate(-7deg)}
+.note-search{right:8%;top:150px;background:#f1d6c8;color:#3b2927;transform:rotate(6deg)}
+.platform-symbol,.search-symbol{font-size:30px;line-height:1}
+.creative-note small{font:9px var(--mono);letter-spacing:.12em;margin:12px 0 10px;opacity:.7}
+.creative-note b{font:600 23px/1.05 var(--display);letter-spacing:-.05em}
+.creative-note em{font:10px var(--mono);font-style:normal;margin-top:auto;padding-top:16px}
+.creative-sticker{position:absolute;z-index:2;left:42%;top:105px;background:#e6a15b;color:#241a14;padding:16px 19px;font:700 16px/1.12 var(--display);letter-spacing:-.04em;transform:rotate(8deg);box-shadow:0 12px 28px #0004}
+.creative-sticker span{color:#fff4e8}
+.scribble-path{position:absolute;inset:20px 0 0;width:100%;height:85%;color:#f2c8a2;opacity:.8;pointer-events:none}
+.stage-caption{position:absolute;bottom:16px;left:18px;right:18px;display:flex;justify-content:space-between;font:8px var(--mono);letter-spacing:.1em;color:#c6cfdb}
+.client-strip{padding:70px 0 76px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:20px}
+.client-intro{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:9px var(--mono);letter-spacing:.1em}
+.client-names{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:28px;border-bottom:1px solid var(--line)}
+.client-name{position:relative;text-align:left;padding:18px 14px 20px 0;background:none;border:0;border-top:1px solid var(--line);color:var(--muted);font:600 clamp(15px,2vw,23px) var(--display);cursor:pointer;transition:color .2s,transform .2s}
+.client-name span{position:absolute;right:15px;top:20px;font:9px var(--mono);color:var(--muted)}
+.client-name:hover,.client-name.active{color:var(--ink);transform:translateY(-3px)}
+.client-name.active:after{content:"";position:absolute;left:0;bottom:-1px;width:40px;height:3px;background:var(--orange)}
+.client-caption{display:grid;grid-template-columns:1fr 2fr 1fr;gap:20px;align-items:center;padding-top:20px}
+.client-index,.client-hint{font:8px var(--mono);letter-spacing:.1em;color:var(--muted)}
+.client-caption p{font-size:13px;color:var(--ink);margin:0}.client-hint{text-align:right}
+.interactive-journey .journey-track{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.journey-track>i{font-style:normal;color:var(--orange);font-size:22px}
+.journey-node{flex:1;min-width:0;text-align:left;background:transparent;border:0;border-bottom:2px solid var(--line);padding:12px 6px 17px;color:var(--muted);cursor:pointer;transition:.2s}
+.journey-node span,.journey-node b,.journey-node small{display:block}
+.journey-node span{font:9px var(--mono);color:var(--orange);margin-bottom:16px}
+.journey-node b{font:600 clamp(17px,2vw,25px) var(--display);color:var(--ink)}
+.journey-node small{font:9px var(--mono);margin-top:6px}
+.journey-node.active{border-color:var(--orange);transform:translateY(-4px)}
+.journey-node.active b{color:var(--accent)}
+.journey-detail{padding:24px 0 12px;max-width:600px}
+.journey-detail span{font:9px var(--mono);letter-spacing:.1em;color:var(--orange)}
+.journey-detail b{display:block;font:600 25px var(--display);margin:8px 0}
+.journey-detail p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.journey-loop{font:9px var(--mono);letter-spacing:.1em;color:var(--orange);text-align:right}
+.journey-loop span{color:var(--muted);margin-left:7px}
+.service-card{border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;padding:24px 22px 24px 0!important}
+.service-grid{gap:34px!important}.service-card h3{font-size:27px!important}
+.process-grid article{border:0!important;border-top:1px solid var(--line)!important;background:transparent!important;border-radius:0!important;padding:20px 18px 20px 0!important}
+.funnel-panel{background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.funnel-row{border:0!important;border-bottom:1px dashed var(--line)!important;background:transparent!important}
+.funnel-row strong{font:600 13px var(--mono)!important;color:var(--orange)!important}
+.insight{border-bottom:1px solid var(--line)!important;background:transparent!important}
+.proof-band{background:#222b39!important}.proof-band .proof-stats strong{color:#f2b17b!important}
+.faq details{border-bottom:1px solid var(--line)!important;background:transparent!important}
+@media(max-width:760px){
+ .creative-stage{height:370px}.note-meta{left:5%;top:48px}.note-search{right:4%;top:155px}
+ .creative-sticker{left:39%;top:118px;font-size:13px}
+ .client-names{grid-template-columns:repeat(2,1fr)}
+ .client-caption{grid-template-columns:1fr;gap:8px}.client-hint{text-align:left}
+ .interactive-journey .journey-track{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .journey-track>i{display:none}.journey-node{padding:10px;border-bottom:1px solid var(--line);border-left:2px solid var(--line)}
+ .journey-node.active{border-left-color:var(--orange)}
+}
+@media(max-width:430px){.creative-note{width:158px;min-height:155px;padding:14px}.creative-note b{font-size:20px}.note-search{top:170px}.creative-sticker{left:37%;top:125px;padding:12px;font-size:12px}.stage-caption{font-size:7px}}
+
+
+/* === M.A.P. visual direction v2: hand-drawn editorial poster === */
+:root{
+ --bg:#fffefa;--panel:#fffefa;--panel2:#fff3a8;--ink:#171717;--muted:#55514f;
+ --line:#17171735;--accent:#f5ec00;--orange:#ed168b;--blue:#18b8d2;
+ --display:"Space Grotesk",sans-serif;--body:"DM Sans",sans-serif;--mono:"DM Mono",monospace;
+ color-scheme:light
+}
+html[data-theme="light"]{--bg:#fffefa;--panel:#fffefa;--panel2:#fff3a8;--ink:#171717;--muted:#55514f;--line:#17171735;--accent:#f5ec00;--orange:#ed168b;--blue:#18b8d2;color-scheme:light}
+html[data-theme="dark"]{--bg:#fffefa;--panel:#fffefa;--panel2:#fff3a8;--ink:#171717;--muted:#55514f;--line:#17171735;--accent:#f5ec00;--orange:#ed168b;--blue:#18b8d2;color-scheme:light}
+body{background:var(--bg);color:var(--ink)}
+.noise{display:none}
+.site-header{background:#fffefaed;border-bottom:2px solid var(--ink);backdrop-filter:blur(8px)}
+.logo{font-weight:800;letter-spacing:-.09em}
+.logo span{color:var(--orange)}
+.logo small{color:var(--ink);border-color:var(--ink)}
+nav{color:var(--ink);font-size:13px}
+.nav-cta{border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.theme-toggle{background:#fff;border:2px solid var(--ink);border-radius:0;color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.eyebrow,.micro{color:var(--ink);font-weight:700}
+.eyebrow i{background:var(--orange);width:9px;height:9px}
+.hero{padding-top:28px}
+.hero>.eyebrow{font-size:10px}
+.hero-grid{padding:48px 0 25px;gap:5%;grid-template-columns:.95fr 1.05fr}
+.hero h1{font-family:var(--display);font-weight:800;letter-spacing:-.085em;line-height:.91;font-size:clamp(62px,8vw,106px)}
+.hero h1 em,.section-heading h2 em,.contact-copy h2 em,.cro-intro h2 em{color:var(--orange);font-style:normal}
+.hero-lead{color:#494542;font-size:16px}
+.button{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:0}
+.primary{background:var(--accent);color:var(--ink)}
+.text-link{border-color:var(--ink);font-weight:700}
+.hero-proof{border-color:var(--ink);color:var(--ink)}
+.hero-composition{min-height:450px}
+.creative-stage{height:420px;background:#fff;border:5px solid var(--accent);outline:2px solid var(--ink);outline-offset:-10px;border-radius:0;color:var(--ink);overflow:hidden}
+.orbit{border:2px dashed var(--blue)}
+.orbit-one{width:420px;height:250px;left:45px;top:75px}
+.orbit-two{width:280px;height:350px;left:110px;top:30px}
+.creative-note{border:3px solid var(--ink);border-radius:0;box-shadow:5px 5px 0 var(--ink);width:190px;min-height:190px}
+.note-meta{background:var(--blue);color:#101010;transform:rotate(-5deg)}
+.note-search{background:#fff;color:#101010;transform:rotate(5deg);border-color:var(--orange)}
+.platform-symbol,.search-symbol{font-size:34px}
+.creative-note small{font-family:var(--mono);font-weight:700}
+.creative-note b{font-family:var(--display);font-weight:800}
+.creative-note em{font-weight:700}
+.creative-sticker{background:var(--orange);color:#fff;border:2px solid var(--ink);border-radius:50%;width:120px;height:120px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:14px;transform:rotate(9deg);box-shadow:3px 3px 0 var(--ink)}
+.creative-sticker span{color:var(--accent)}
+.scribble-path{color:var(--ink);opacity:1;stroke-linecap:round;stroke-linejoin:round}
+.stage-caption{color:var(--ink);font-weight:700}
+.visual-top,.visual-foot{color:var(--ink);font-weight:700}
+.metrics{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.metric b{color:var(--orange)}
+.metric-intro p,.metric-note{color:var(--muted)}
+.client-strip{background:#fffefa;border-top:0;border-bottom:2px solid var(--ink)}
+.client-intro{color:var(--ink);font-weight:700}
+.client-names{border-color:var(--ink)}
+.client-name{color:#444;border-top:2px solid var(--ink);font-weight:800}
+.client-name:hover,.client-name.active{color:var(--orange)}
+.client-name.active:after{height:5px;background:var(--accent)}
+.client-caption p{font-weight:600}
+.section-heading h2,.contact-copy h2,.cro-intro h2{font-family:var(--display);font-weight:800;letter-spacing:-.07em}
+.service-grid{gap:28px!important}
+.service-card{border-top:3px solid var(--ink)!important;padding-top:22px!important}
+.service-card h3{font-weight:800;letter-spacing:-.06em}
+.service-card p,.service-card li{color:#45413f}
+.service-card li::marker{color:var(--orange)}
+.card-top{color:var(--ink);font-weight:700}
+.vector-meta,.google-vector,.cro-vector{border:3px solid var(--ink)!important;border-radius:0!important;background:#fff!important;box-shadow:5px 5px 0 var(--accent)}
+.social-orbit{background:var(--blue)!important;border:2px solid var(--ink)}
+.bubble{border:2px solid var(--ink)!important;background:var(--accent)!important;color:var(--ink)!important;border-radius:0!important}
+.searchbar{border:2px solid var(--ink)!important}
+.search-result{border-left:5px solid var(--orange)!important}
+.cro-section{position:relative}
+.cro-intro{align-items:start}
+.funnel-panel{background:#fff!important;border:3px solid var(--ink)!important;box-shadow:6px 6px 0 var(--blue)}
+.funnel-row{background:transparent!important;border:0!important;border-bottom:2px dashed #777!important}
+.funnel-row strong{color:var(--orange)!important;font-weight:800!important}
+.funnel-down{color:var(--orange)!important;font-weight:900}
+.funnel-row.friction .funnel-icon{color:var(--orange)}
+.funnel-row.final .funnel-icon{color:var(--blue)}
+.illustrative{color:var(--muted)}
+.insight{border-bottom:2px solid var(--ink)!important;background:transparent!important}
+.insight>span{color:var(--orange)!important;font-weight:800}
+.cro-callout{background:var(--accent)!important;color:var(--ink)!important;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.cro-callout a{color:var(--ink)!important;border-color:var(--ink)}
+.journey{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.journey-node{border-bottom:3px solid var(--ink)}
+.journey-node b{font-weight:800}
+.journey-node.active{border-color:var(--orange)}
+.journey-node span,.journey-detail span{color:var(--orange);font-weight:800}
+.journey-detail b{font-weight:800}
+.journey-track>i{color:var(--orange);font-size:28px}
+.journey-loop{color:var(--orange);font-weight:800}
+.process-grid article{border-top:2px solid var(--ink)!important}
+.process-art{color:var(--orange)!important}
+.process-grid article small{color:var(--orange);font-weight:800}
+.proof-band{background:var(--blue)!important;color:var(--ink)!important;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.proof-band .eyebrow,.proof-band p{color:var(--ink)!important}
+.proof-band h2{font-weight:800}
+.proof-band .proof-stats strong{color:var(--orange)!important}
+.faq details{border-bottom:2px solid var(--ink)!important;background:transparent!important}
+.faq summary{font-weight:700}
+.contact-section{background:#fff3a8!important;border-top:3px solid var(--ink)}
+.lead-form{background:#fffefa!important;border:3px solid var(--ink)!important;border-radius:0!important;box-shadow:7px 7px 0 var(--ink)}
+.lead-form input,.lead-form select,.lead-form textarea{border:2px solid var(--ink)!important;border-radius:0!important;background:#fff!important}
+.lead-form label{font-weight:700}
+footer{border-top:3px solid var(--ink);color:var(--ink)}
+footer .logo{color:var(--ink)}
+/* Marker-like details and loose annotations */
+.hero .micro:after{content:" ✳";color:var(--orange);font-size:19px}
+.section-heading h2:after{content:"";display:block;width:76px;border-top:5px solid var(--accent);transform:rotate(-3deg);margin-top:15px}
+.client-intro .eyebrow:before{content:"✳ ";color:var(--orange);font-size:15px}
+.client-hint{color:var(--orange)!important}
+@media(max-width:760px){
+ .hero-grid{grid-template-columns:1fr;gap:28px}
+ .hero-composition{min-height:390px}
+ .creative-stage{height:370px}
+ .creative-note{width:160px;min-height:160px;padding:14px}
+ .creative-note b{font-size:20px}
+ .note-search{top:155px}
+ .creative-sticker{left:39%;top:115px}
+ .client-names{grid-template-columns:repeat(2,1fr)}
+ .client-caption{grid-template-columns:1fr}
+ .client-hint{text-align:left}
+}
+@media(max-width:430px){
+ .creative-stage{height:345px}
+ .creative-note{width:145px;min-height:150px;padding:12px}
+ .creative-note b{font-size:18px}
+ .note-meta{left:4%;top:42px}
+ .note-search{right:4%;top:150px}
+ .creative-sticker{left:37%;top:112px;width:100px;height:100px;font-size:12px}
+ .stage-caption{font-size:6px}
+}
+
+
+/* Hand-lettered headline treatment from the visual reference */
+.hero h1,.section-heading h2,.contact-copy h2,.cro-intro h2{
+ font-family:"Kalam","Space Grotesk",sans-serif;
+ font-weight:700;letter-spacing:-.055em;
+}
+.hero h1{line-height:.98}
+.hero h1 em,.section-heading h2 em,.contact-copy h2 em,.cro-intro h2 em{
+ color:var(--orange);text-decoration:underline;text-decoration-color:var(--accent);
+ text-decoration-thickness:5px;text-underline-offset:7px;
+}
+
+/* CRO-first conversion system / accessible high-contrast colour correction */
+:root{--bg:#fffefa;--panel:#fffefa;--panel2:#fff6c9;--ink:#171717;--muted:#514c49;--line:#17171735;--accent:#087d91;--orange:#b51262;--blue:#087d91;color-scheme:light}
+html[data-theme="light"],html[data-theme="dark"]{--bg:#fffefa;--panel:#fffefa;--panel2:#fff6c9;--ink:#171717;--muted:#514c49;--line:#17171735;--accent:#087d91;--orange:#b51262;--blue:#087d91;color-scheme:light}
+body{background:var(--bg);color:var(--ink)}
+/* Yellow is for fills, highlights and underlines — never small text on white. */
+.hero h1 em,.section-heading h2 em,.contact-copy h2 em,.cro-intro h2 em{color:var(--orange)!important}
+.metric b,.journey-node.active b,.funnel-row strong,.process-grid article small{color:var(--orange)!important}
+.eyebrow,.micro,.client-intro,.client-index,.client-hint{color:var(--ink)}
+.creative-sticker{background:var(--orange);color:#fff;border-color:var(--ink)}
+.creative-sticker span{color:#fff6c9}
+.note-meta{background:#c8f4f8;color:#102a2e}
+.note-search{background:#fff0f6;color:#351222;border-color:var(--orange)}
+.primary,.button.primary,.nav-cta{background:var(--orange)!important;color:#fff!important;border:2px solid var(--ink)!important;box-shadow:4px 4px 0 var(--ink)!important}
+.primary:hover,.button.primary:hover,.nav-cta:hover{background:#8f0c4a!important;transform:translate(-1px,-1px)}
+.text-link,.card-link,.cro-callout a{color:var(--orange)!important}
+.service-card .card-link{font-weight:800}
+.hero-proof{border-color:var(--ink);color:var(--ink)}
+.hero-proof span:last-child{color:var(--orange)}
+.client-name.active,.client-name:hover{color:var(--orange)}
+.client-name.active:after{background:#b51262}
+.proof-band{background:#c8f4f8!important}
+.proof-band .proof-stats strong{color:var(--orange)!important}
+.proof-band .proof-stats span{color:var(--ink)}
+.cro-callout{background:#fff3a5!important;color:var(--ink)!important}
+.cro-callout a{color:var(--orange)!important}
+.quick-diagnostic{margin:54px 0 30px;padding:30px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}
+.diagnostic-intro h3{font:700 clamp(28px,3vw,42px)/1.02 var(--display);letter-spacing:-.06em;margin:12px 0}
+.diagnostic-intro p{color:var(--muted);max-width:350px;line-height:1.65}
+.diagnostic-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.diagnostic-option{position:relative;text-align:left;background:#fff;border:2px solid var(--ink);padding:16px 38px 16px 15px;min-height:104px;cursor:pointer;box-shadow:3px 3px 0 #17171722;transition:transform .2s,background .2s}
+.diagnostic-option:hover{transform:translateY(-3px)}
+.diagnostic-option span{display:block;font:10px var(--mono);color:var(--orange);margin-bottom:12px}
+.diagnostic-option b{font:700 15px/1.2 var(--display);color:var(--ink)}
+.diagnostic-option i{position:absolute;right:14px;top:14px;font-style:normal;color:var(--orange)}
+.diagnostic-option.active{background:#fff3a5;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--orange)}
+.diagnostic-result{grid-column:2;padding:18px 20px;background:#c8f4f8;border-left:5px solid var(--blue);margin-top:-15px}
+.diagnostic-result span{font:700 9px var(--mono);letter-spacing:.12em;color:var(--blue)}
+.diagnostic-result b{display:block;font:700 21px var(--display);margin:8px 0}
+.diagnostic-result p{font-size:13px;line-height:1.6;color:#26393b;margin:0 0 12px}
+.diagnostic-result a{font-weight:800;color:var(--orange);text-decoration:underline;text-underline-offset:4px}
+.form-note{line-height:1.5}
+.lead-form .submit{width:100%;justify-content:center;min-height:54px;font-weight:800}
+.lead-form .form-note{font-size:11px;color:#514c49}
+.site-header .logo small{color:var(--ink)}
+.mobile-convert{display:none}
+@media(max-width:760px){
+ .quick-diagnostic{grid-template-columns:1fr;gap:18px;margin:38px 0 22px}
+ .diagnostic-options{grid-template-columns:1fr 1fr}
+ .diagnostic-result{grid-column:1;margin-top:0}
+ .mobile-convert{display:flex;position:fixed;z-index:1000;left:12px;right:12px;bottom:12px;justify-content:center;align-items:center;gap:8px;padding:14px 18px;background:var(--orange);color:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:800;text-decoration:none}
+ body{padding-bottom:72px}
+}
+@media(max-width:430px){.diagnostic-options{grid-template-columns:1fr}.diagnostic-option{min-height:80px}}
+
+
+/* Anonymised case studies and platform proof */
+.portfolio .section-heading{margin-bottom:34px}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.case-card{background:var(--panel);border:1px solid var(--line);padding:23px;min-height:250px;display:flex;flex-direction:column}
+.case-kicker{display:flex;justify-content:space-between;gap:10px;font:9px var(--mono);letter-spacing:.07em;color:var(--muted)}
+.case-kicker span{color:var(--accent)}
+.case-card h3{font:600 23px/1.12 var(--display);letter-spacing:-.045em;margin:24px 0 9px;max-width:460px}
+.case-card p{font-size:12px;line-height:1.65;color:var(--muted);max-width:520px;margin:0}
+.case-result{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:22px}
+.case-result b{font:600 38px var(--display);letter-spacing:-.06em;color:var(--accent)}
+.case-result small,.case-detail{font:9px var(--mono);letter-spacing:.04em;color:var(--muted)}
+.case-detail{margin-top:4px;letter-spacing:0}
+.case-detail strong{color:var(--ink);font-weight:500}
+.proof-screens{margin-top:58px}
+.proof-screen-heading{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:15px;font:9px var(--mono);letter-spacing:.07em;color:var(--muted)}
+.proof-screens figure{margin:0 0 14px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.proof-screens img{display:block;width:100%;height:auto}
+.proof-screens figcaption{padding:9px 12px;background:var(--panel);font:9px var(--mono);color:var(--muted)}
+.proof-screen-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.case-grid,.proof-screen-pair{grid-template-columns:1fr}.case-card{min-height:225px;padding:19px}.proof-screen-heading{flex-direction:column}.case-card h3{font-size:21px}}
+
+
+/* Contrast pass: yellow remains a highlight colour, not a text colour */
+:root{--accent:#087d91}
+.eyebrow,.micro,.case-kicker span,.case-result b,.metric b,
+.journey-node.active b,.funnel-row strong,.process-grid article small,
+.text-link,.card-link{color:#087d91!important}
+.client-name.active:after{background:#b51262!important}
+
+.proof-carousel{position:relative}
+.proof-carousel-stage{position:relative}
+.proof-slide{display:none;margin:0;background:#fff;border:1px solid var(--line);overflow:hidden}
+.proof-slide.active{display:block;animation:proofFade .28s ease}
+.proof-slide img{display:block;width:100%;height:auto;max-height:590px;object-fit:contain;background:#fff}
+.proof-slide figcaption{padding:10px 13px;background:var(--panel);font:10px var(--mono);color:var(--muted)}
+.proof-carousel-controls{display:flex;align-items:center;gap:14px;padding-top:13px}
+.proof-arrow{width:38px;height:38px;border:2px solid var(--ink);background:#fff;color:var(--ink);font-size:20px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.proof-arrow:hover{background:#c8f4f8}
+.proof-dots{display:flex;gap:8px;align-items:center}
+.proof-dot{width:9px;height:9px;border:1px solid var(--ink);border-radius:50%;background:#fff;padding:0;cursor:pointer}
+.proof-dot.active{background:#b51262;transform:scale(1.25)}
+.proof-count{margin-left:auto;font:10px var(--mono);color:var(--muted)}
+@keyframes proofFade{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.proof-slide img{max-height:360px}.proof-carousel-controls{gap:10px}}
+
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<header class="site-header">
+  <a class="logo" href="#top">M<span>.</span>A<span>.</span>P<span>.</span><small>PERFORMANCE STUDIO</small></a>
+  <nav id="nav"><a href="#services">Services</a><a href="#clients">Clients</a><a href="#method">How we work</a><a href="#cro">CRO audit</a><a href="#results">Results</a><a href="#contact" class="nav-cta">Book a call ↗</a></nav>
+  <div class="header-actions"><button id="themeToggle" class="theme-toggle" aria-label="Switch to light theme"><span class="theme-icon">☼</span><span class="theme-label">Light mode</span></button><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+</header>
+<main id="top">
+<section class="hero shell">
+  <div class="eyebrow"><i></i> M.A.P. / MEDIA ADS PERFORMANCE <span>PAID MEDIA THAT EARNS ITS KEEP</span></div>
+  <div class="hero-grid">
+    <div class="hero-copy"><div class="micro">MEDIA ADS PERFORMANCE</div>
+      <h1>Clicks are<br>easy.<br><em>Customers<br>are the goal.</em></h1>
+      <p class="hero-lead">M.A.P. helps businesses turn Meta Ads and Google Ads into a clearer path to enquiries and sales — by improving the campaign, the landing page and everything between the click and the customer.</p>
+      <div class="hero-actions"><a class="button primary" href="#contact">Request a media review <b>↗</b></a><a class="text-link" href="#clients">See selected work ↓</a></div>
+      <div class="hero-proof"><span>CAMPAIGNS THAT ATTRACT</span><span>WEBSITES THAT CONVERT.</span></div>
+    </div>
+
+    <div class="hero-visual hero-composition">
+      <div class="visual-top"><span>MEDIA ADS PERFORMANCE / M.A.P.</span><span>01 — 03</span></div>
+      <div class="creative-stage">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="creative-note note-meta"><span class="platform-symbol">∞</span><small>PAID SOCIAL</small><b>Make them<br>stop scrolling.</b><em>Meta Ads ↗</em></div>
+        <div class="creative-note note-search"><span class="search-symbol">⌕</span><small>PAID SEARCH</small><b>Show up<br>when it matters.</b><em>Google Ads ↗</em></div>
+        <div class="creative-sticker">AD<br>→ PAGE<br><span>→ ACTION</span></div>
+        <svg class="scribble-path" viewBox="0 0 520 330" aria-hidden="true"><path d="M35 240 C95 30 170 40 215 145 S325 280 360 160 S445 60 485 100" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 8"/><path d="M470 83 L487 101 L465 108" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <div class="stage-caption"><span>CREATIVE × MEDIA × CONVERSION</span><span>THE WHOLE JOURNEY, IN VIEW</span></div>
+      </div>
+      <div class="visual-foot"><span>NO VANITY DASHBOARDS.</span><span>JUST THE WORK THAT MOVES THINGS.</span></div>
+    </div>
+  </div>
+</section>
+<section class="metrics shell" id="results">
+  <div class="metric-intro"><span class="eyebrow">THE EXPERIENCE, IN NUMBERS</span><p>Performance should be measured in outcomes. Here's the experience we bring to the table.</p></div>
+  <div class="metric"><b>$700K<span>+</span></b><small>AD BUDGETS MANAGED</small></div><div class="metric"><b>$3M<span>+</span></b><small>REVENUE GENERATED</small></div><div class="metric"><b>2.4<span>×</span></b><small>AVERAGE ROAS</small></div>
+  <p class="metric-note">Figures reflect reported experience across campaigns and industries; results vary by business, offer, market and spend.</p>
+
+</section>
+
+<section class="section shell portfolio" id="clients">
+ <div class="section-heading">
+  <div class="eyebrow">01 / SELECTED WORK</div>
+  <h2>Real accounts.<br><em>Measurable growth.</em></h2>
+  <p>Client identities and campaign labels are anonymised. The screenshots retain the original platform reporting metrics.</p>
+ </div>
+ <div class="case-grid">
+  <article class="case-card">
+   <div class="case-kicker">JEWELLERY BRAND <span>META ADS</span></div>
+   <h3>Scaling revenue without losing sight of efficiency.</h3>
+   <p>Restructured campaigns, tested creative and refined audiences to reach the target of 2x+ ROAS.</p>
+   <div class="case-result"><b>+36%</b><small>REVENUE GROWTH</small></div>
+   <div class="case-detail">Revenue: <strong>$41,426 → $56,368.99</strong></div>
+  </article>
+  <article class="case-card">
+   <div class="case-kicker">APPAREL BRAND <span>META ADS</span></div>
+   <h3>Turning a lean budget into stronger monthly sales.</h3>
+   <p>Built a full-funnel approach with creative optimisation, interest-based targeting and lookalike audiences.</p>
+   <div class="case-result"><b>+262%</b><small>REVENUE GROWTH</small></div>
+   <div class="case-detail">Monthly revenue: <strong>$3,060.72 → $11,089</strong></div>
+  </article>
+  <article class="case-card">
+   <div class="case-kicker">CLUTCHES & HANDBAGS <span>GOOGLE ADS</span></div>
+   <h3>Rebuilding performance around Performance Max.</h3>
+   <p>Optimised product feeds, creative assets, audience signals and conversion tracking to improve returns.</p>
+   <div class="case-result"><b>2x+</b><small>ROAS ACHIEVED</small></div>
+   <div class="case-detail">Monthly revenue: <strong>$2,000 → $5,000</strong> · +150%</div>
+  </article>
+  <article class="case-card">
+   <div class="case-kicker">FURNITURE BRAND <span>META ADS</span></div>
+   <h3>Driving purchases with a measurable return.</h3>
+   <p>Optimised purchase-focused campaigns and audience/creative combinations across the reporting period.</p>
+   <div class="case-result"><b>597</b><small>PURCHASES</small></div>
+   <div class="case-detail">Ad spend: <strong>$18,332.43</strong> · ROAS: <strong>2.09x</strong></div>
+  </article>
+ </div>
+
+ <div class="proof-screens">
+  <div class="proof-screen-heading"><span>ANONYMISED PLATFORM SNAPSHOTS</span><span>CLIENT & CAMPAIGN LABELS REMOVED</span></div>
+  <div class="proof-carousel" aria-label="Anonymised campaign screenshots">
+   <div class="proof-carousel-stage">
+    <figure class="proof-slide active"><img src="assets/meta-campaigns-anon.png" alt="Anonymised Meta Ads campaign performance report"><figcaption>Meta Ads · Campaign performance</figcaption></figure>
+    <figure class="proof-slide"><img src="assets/google-pmax-anon.png" alt="Anonymised Google Ads Performance Max report"><figcaption>Google Ads · Performance Max</figcaption></figure>
+    <figure class="proof-slide"><img src="assets/meta-adsets-anon.png" alt="Anonymised Meta Ads audience and ad set report"><figcaption>Meta Ads · Audience and ad set performance</figcaption></figure>
+    <figure class="proof-slide"><img src="assets/meta-results-anon.png" alt="Anonymised Meta Ads purchase and ROAS report"><figcaption>Meta Ads · Purchases and ROAS</figcaption></figure>
+   </div>
+   <div class="proof-carousel-controls">
+    <button class="proof-arrow" type="button" data-proof-prev aria-label="Previous screenshot">←</button>
+    <div class="proof-dots" role="tablist" aria-label="Choose screenshot">
+     <button class="proof-dot active" type="button" aria-label="Show screenshot 1" aria-selected="true"></button>
+     <button class="proof-dot" type="button" aria-label="Show screenshot 2" aria-selected="false"></button>
+     <button class="proof-dot" type="button" aria-label="Show screenshot 3" aria-selected="false"></button>
+     <button class="proof-dot" type="button" aria-label="Show screenshot 4" aria-selected="false"></button>
+    </div>
+    <span class="proof-count" aria-live="polite">01 / 04</span>
+    <button class="proof-arrow" type="button" data-proof-next aria-label="Next screenshot">→</button>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section shell" id="services">
+  <div class="section-heading"><div class="eyebrow">02 / WHAT WE DO</div><h2>Paid media,<br><em>with a point of view.</em></h2><p>The ad makes a promise. The landing page needs to keep it. We connect both sides so paid traffic has a better chance of becoming a customer.</p></div>
+  <div class="service-grid">
+    <article class="service-card service-meta"><div class="card-top"><span>01 / PAID SOCIAL</span><span class="mini-icon">◉</span></div><div class="vector-meta"><div class="social-orbit">◎</div><span class="bubble b1">AUDIENCE</span><span class="bubble b2">CREATIVE</span><span class="bubble b3">CONVERSION</span><div class="vector-arrow">↗</div></div><h3>Meta Ads</h3><p>Reach the right people on Facebook and Instagram with clear offers, strong creative and campaign testing tied to meaningful business actions.</p><ul><li>Campaign strategy & account structure</li><li>Reach, impressions and frequency analysis</li><li>CTR, CPC, CPM and engagement optimisation</li><li>Audience, placement and creative testing</li><li>Creative testing and optimisation</li><li>Pixel, CAPI and event tracking review</li></ul><a href="#contact" class="card-link">Grow reach. Earn engagement. Drive action ↗</a></article>
+    <article class="service-card service-google"><div class="card-top"><span>02 / PAID SEARCH</span><span class="mini-icon">⌕</span></div><div class="google-vector"><div class="searchbar"><span>⌕</span> best solution for my business <b>⌕</b></div><div class="search-result"><small>SPONSORED · YOURBRAND.COM</small><b>Reach customers when intent is high</b><span>Relevant message · Clear offer · Useful landing page</span></div><div class="google-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><h3>Google Ads & PPC</h3><p>Capture active demand with tightly structured Search and Performance Max campaigns, relevant ad messaging and conversion-focused landing experiences.</p><ul><li>Search and Performance Max strategy</li><li>Search terms, keywords and intent analysis</li><li>Impression share, CTR and CPC optimisation</li><li>Ad copy and conversion tracking</li><li>Budget allocation and optimisation</li></ul><a href="#contact" class="card-link">Turn searches into conversions ↗</a></article>
+    <article class="service-card service-cro"><div class="card-top"><span>03 / CONVERSION EXPERIENCE</span><span class="mini-icon">⌖</span></div><div class="cro-vector"><div class="page-wire"><div class="wire-nav"></div><div class="wire-hero"><i></i><b></b><span></span><em></em></div><div class="wire-row"><i></i><i></i><i></i></div><div class="heat"></div></div><span class="audit-tag">FRICTION FOUND ↗</span><span class="audit-circle">◎</span></div><h3>CRO Audit</h3><p>Find what stops visitors from becoming leads or customers — and prioritise the fixes that can improve conversion.</p><ul><li>Landing page and funnel review</li><li>Message match: ad promise to page</li><li>UX, trust and form-friction analysis</li><li>Prioritised recommendations and tests</li></ul><a href="#cro" class="card-link">See why CRO matters ↗</a></article>
+  </div>
+</section>
+<section class="dark-band">
+ <div class="shell method-grid" id="method"><div><div class="eyebrow">03 / HOW WE MAKE MEDIA PERFORM</div><h2>One connected<br>customer journey.</h2><p>A click is only the beginning. We look at what happens before it, what happens after it, and where momentum gets lost.</p><a class="button outline" href="#contact">Review my conversion journey ↗</a></div>
+
+ <div class="journey interactive-journey">
+  <div class="journey-track">
+   <button class="journey-node active" data-step="0" type="button"><span>01</span><b>Attract</b><small>Meta / Google</small></button><i>↗</i>
+   <button class="journey-node" data-step="1" type="button"><span>02</span><b>Connect</b><small>Creative / offer</small></button><i>↗</i>
+   <button class="journey-node" data-step="2" type="button"><span>03</span><b>Convert</b><small>Landing page / CRO</small></button><i>↗</i>
+   <button class="journey-node" data-step="3" type="button"><span>04</span><b>Improve</b><small>Learn / optimise</small></button>
+  </div>
+  <div class="journey-detail" aria-live="polite"><span id="journeyNumber">01 / THE FIRST MOVE</span><b id="journeyTitle">Earn the right attention.</b><p id="journeyText">Put the offer in front of the people most likely to care — across paid social and paid search.</p></div>
+  <div class="journey-loop">↶ <span>INSIGHT FEEDS THE NEXT CAMPAIGN</span></div>
+ </div>
+</div>
+</section>
+<section class="section shell cro-section" id="cro">
+ <div class="eyebrow">04 / WHY CONVERSION RATE OPTIMISATION?</div>
+ <div class="cro-intro"><h2>Your ads can<br>win the click.<br><em>Your page has<br>to win the customer.</em></h2><div><p>You can pay to bring the right people to your website. But if the landing page is unclear, slow, confusing or unconvincing, that paid traffic can leave without taking action.</p><p><b>CRO (Conversion Rate Optimisation)</b> is the process of identifying and reducing the friction between the click and the conversion.</p><a class="text-link" href="#contact">Ask about a CRO audit ↗</a></div></div>
+ <div class="cro-explainer">
+   <div class="funnel-panel"><div class="funnel-label">THE PAID TRAFFIC JOURNEY</div><div class="funnel-row"><span class="funnel-icon">▣</span><div><b>Ad click</b><small>Audience sees an ad and clicks</small></div><strong>CLICK</strong></div><div class="funnel-down">↓</div><div class="funnel-row"><span class="funnel-icon">▤</span><div><b>Landing page visit</b><small>Visitor evaluates the offer</small></div><strong>VISIT</strong></div><div class="funnel-down">↓</div><div class="funnel-row friction"><span class="funnel-icon">⚠</span><div><b>Drop-off / friction</b><small>Confusion, mismatch or weak trust</small></div><strong>CHECK</strong></div><div class="funnel-down">↓</div><div class="funnel-row final"><span class="funnel-icon">✓</span><div><b>Lead or purchase</b><small>The action your campaign is built for</small></div><strong>ACTION</strong></div><small class="illustrative">A JOURNEY MODEL — NOT PERFORMANCE DATA</small></div>
+   <div class="cro-copy"><h3>Find the leak before you increase the spend.</h3><p>If people click but do not enquire or buy, the issue may be the offer, message match, page experience, trust, form or tracking. A CRO review helps identify what to investigate first.</p><div class="insight"><span>01</span><div><b>Ad-to-page message match</b><small>Does the page continue the promise that made someone click?</small></div></div><div class="insight"><span>02</span><div><b>Clarity and trust</b><small>Can a visitor quickly understand the offer, proof and next step?</small></div></div><div class="insight"><span>03</span><div><b>Friction and usability</b><small>Are forms, navigation, mobile layout or page speed getting in the way?</small></div></div><div class="insight"><span>04</span><div><b>Measurement and testing</b><small>Are key events tracked correctly, and can changes be tested against a baseline?</small></div></div></div>
+ </div>
+
+ <div class="quick-diagnostic" id="quickDiagnostic">
+  <div class="diagnostic-intro">
+   <span class="eyebrow">A 20-SECOND CHECK-IN</span>
+   <h3>Where is growth getting stuck?</h3>
+   <p>Choose the situation that sounds most like your business. We'll point you towards the right starting conversation.</p>
+  </div>
+  <div class="diagnostic-options" role="group" aria-label="Choose your current marketing challenge">
+   <button type="button" class="diagnostic-option active" data-issue="Clicks are coming in, but leads or sales are low"><span>01</span><b>Getting clicks, not enough conversions</b><i>↗</i></button>
+   <button type="button" class="diagnostic-option" data-issue="Lead quality is low or inconsistent"><span>02</span><b>Leads are coming in, but quality is low</b><i>↗</i></button>
+   <button type="button" class="diagnostic-option" data-issue="Ad costs are rising or performance is inconsistent"><span>03</span><b>Ad costs are rising / results fluctuate</b><i>↗</i></button>
+   <button type="button" class="diagnostic-option" data-issue="I need to launch or scale paid advertising"><span>04</span><b>Need to launch or scale paid media</b><i>↗</i></button>
+  </div>
+  <div class="diagnostic-result" aria-live="polite">
+   <span id="diagnosticLabel">A GOOD PLACE TO START</span>
+   <b id="diagnosticTitle">Review the journey after the click.</b>
+   <p id="diagnosticText">We'd start by checking the ad-to-page message match, mobile experience, offer clarity, form friction and conversion tracking.</p>
+   <a href="#contact" id="diagnosticCta">Discuss this with M.A.P. ↗</a>
+  </div>
+ </div>
+
+ <div class="cro-callout"><span>THE TAKEAWAY</span><b>Do not pay to scale a journey you have not checked.</b><a href="#contact">Request a CRO conversation ↗</a></div>
+</section>
+<section class="section shell process">
+ <div class="section-heading"><div class="eyebrow">05 / HOW WE WORK</div><h2>Good questions.<br><em>Better campaigns.</em></h2><p>A focused process that connects diagnosis, execution and continuous improvement.</p></div>
+ <div class="process-grid"><article><small>01 / DISCOVER</small><div class="process-art magnify">⌕</div><h3>Understand the business</h3><p>We learn your offer, audience, economics, existing campaigns and growth priorities.</p></article><article><small>02 / DIAGNOSE</small><div class="process-art nodes">◌<span>↗</span>◉</div><h3>Find the opportunity</h3><p>We assess media, tracking, creative and conversion experience to identify the biggest gaps.</p></article><article><small>03 / EXECUTE</small><div class="process-art cursor">↖<i></i><i></i></div><h3>Build and launch</h3><p>We put the strategy into action with a clear testing plan and meaningful measurement.</p></article><article><small>04 / IMPROVE</small><div class="process-art bars"><i></i><i></i><i></i><i></i></div><h3>Learn and optimise</h3><p>We use performance signals to refine campaigns and improve the customer journey.</p></article></div>
+</section>
+<section class="proof-band"><div class="shell proof-grid"><div><div class="eyebrow">A PERFORMANCE-FIRST POINT OF VIEW</div><h2>Don't optimise<br>in silos.</h2></div><p>Better outcomes come from understanding the relationship between targeting, creative, offer, landing page and follow-up. That's the lens we bring to every engagement.</p><div class="proof-stats"><span>MEDIA</span><b>×</b><span>CREATIVE</span><b>×</b><span>CONVERSION</span><b>→</b><strong>GROWTH</strong></div></div></section>
+<section class="section shell faq"><div class="section-heading"><div class="eyebrow">06 / GOOD QUESTIONS</div><h2>Before we<br><em>get started.</em></h2></div><div class="faq-grid">
+ <details><summary>Do you manage both Meta Ads and Google Ads?</summary><p>Yes. We can support Meta Ads, Google Ads/PPC, or a connected approach based on your audience, offer and goals.</p></details>
+ <details><summary>What is a CRO audit?</summary><p>A structured review of your landing page and conversion journey. We identify issues that may be reducing enquiries or sales and provide prioritised recommendations.</p></details>
+ <details><summary>Do I need to be running ads already?</summary><p>No. We can discuss a new campaign setup or review an existing account and website.</p></details>
+ <details><summary>Can you guarantee a specific ROAS?</summary><p>No responsible agency can guarantee a fixed return. Performance depends on factors including the offer, market, pricing, competition, budget, website and sales process.</p></details>
+ <details><summary>What happens after I submit the form?</summary><p>Share your details and preferred callback window. Once the form is connected to our lead inbox or CRM, our team can review your enquiry and contact you.</p></details>
+ <details><summary>Can you audit my landing page without taking over my ads?</summary><p>Yes. A CRO audit can be a focused standalone engagement, even if another team manages your media.</p></details>
+</div></section>
+<section class="contact-section" id="contact"><div class="shell contact-grid"><div class="contact-copy"><div class="eyebrow">07 / LET'S TALK ABOUT GROWTH</div><h2>Let's find your<br><em>next move.</em></h2><p>Tell us what you are trying to improve. We will review your enquiry and get in touch to discuss the most useful next step.</p><div class="contact-aside"><span>◉</span><div><b>A real conversation. No pressure.</b><small>Share your details and we'll arrange a call.</small></div></div></div>
+<form class="lead-form" id="leadForm">
+ <div class="form-heading"><b>REQUEST A MEDIA PERFORMANCE REVIEW</b><span>Fields marked * are required</span></div>
+ <div class="form-row"><label>Your name *<input name="name" autocomplete="name" placeholder="Full name" required></label><label>Work email *<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label></div>
+ <div class="form-row"><label>Phone number *<input name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000" required></label><label>Country / region *<select name="country" id="country" required><option value="US">United States</option><option value="CA">Canada</option><option value="IN">India</option><option value="GB">United Kingdom</option><option value="AU">Australia</option><option value="DE">Germany</option><option value="FR">France</option><option value="NL">Netherlands</option><option value="SG">Singapore</option><option value="AE">United Arab Emirates</option><option value="OTHER">Other</option></select></label></div>
+ <label>Company website<input name="website" type="url" placeholder="https://yourwebsite.com"></label>
+ <div class="form-row"><label>What do you need help with? *<select name="service" required><option value="">Choose a service</option><option>Meta Ads</option><option>Google Ads / PPC</option><option>CRO audit / landing page optimisation</option><option>Paid media + CRO</option><option>Not sure yet</option></select></label><label>Monthly ad budget <select name="budget" id="budget"></select></label></div>
+ <label>Anything else we should know?<textarea name="message" rows="3" placeholder="What is happening with your campaigns or website? What would you like to improve?"></textarea></label>
+ <label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted by M.A.P. about my enquiry.</span></label>
+ <button class="button primary submit" type="submit">Request my review <b>↗</b></button><p class="form-note" id="formNote">Your details will only be used to respond to your enquiry. Form delivery needs to be connected before launch.</p>
+</form></div></section>
+</main>
+<a class="mobile-convert" href="#contact">Request a media review <span>↗</span></a>
+<footer><a class="logo" href="#top">M<span>.</span>A<span>.</span>P<span>.</span></a><span>MEDIA ADS PERFORMANCE</span><span>© <b id="year"></b> M.A.P. — MEDIA ADS PERFORMANCE</span></footer>
+<script>
+const root=document.documentElement;
+const themeButton=document.querySelector("#themeToggle");
+function setTheme(theme){root.dataset.theme=theme;const light=theme==="light";themeButton.querySelector(".theme-icon").textContent=light?"☾":"☼";themeButton.querySelector(".theme-label").textContent="Light theme";themeButton.setAttribute("aria-label",light?"Switch to dark theme":"Switch to light theme");}
+themeButton.addEventListener("click",()=>setTheme(root.dataset.theme==="dark"?"light":"dark"));
+const menuButton=document.querySelector("#menuToggle"),nav=document.querySelector("#nav");
+menuButton.addEventListener("click",()=>{nav.classList.toggle("open");menuButton.setAttribute("aria-label",nav.classList.contains("open")?"Close menu":"Open menu");});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+document.querySelector("#year").textContent=new Date().getFullYear();
+
+// Country is preselected from browser locale when supported; the visitor can always change it.
+const country=document.querySelector("#country"),budget=document.querySelector("#budget");
+const markets={
+ US:{currency:"USD",ranges:["Under $3,000","$3,000–$5,000","$5,000–$10,000","$10,000–$25,000","$25,000+"]},
+ CA:{currency:"CAD",ranges:["Under C$4,000","C$4,000–C$7,000","C$7,000–C$14,000","C$14,000–C$35,000","C$35,000+"]},
+ IN:{currency:"INR",ranges:["Under ₹2.5 lakh","₹2.5–5 lakh","₹5–10 lakh","₹10–25 lakh","₹25 lakh+"]},
+ GB:{currency:"GBP",ranges:["Under £2,500","£2,500–£4,000","£4,000–£8,000","£8,000–£20,000","£20,000+"]},
+ AU:{currency:"AUD",ranges:["Under A$4,000","A$4,000–A$7,000","A$7,000–A$14,000","A$14,000–A$35,000","A$35,000+"]},
+ DE:{currency:"EUR",ranges:["Under €3,000","€3,000–€5,000","€5,000–€10,000","€10,000–€25,000","€25,000+"]},
+ FR:{currency:"EUR",ranges:["Under €3,000","€3,000–€5,000","€5,000–€10,000","€10,000–€25,000","€25,000+"]},
+ NL:{currency:"EUR",ranges:["Under €3,000","€3,000–€5,000","€5,000–€10,000","€10,000–€25,000","€25,000+"]},
+ SG:{currency:"SGD",ranges:["Under S$4,000","S$4,000–S$7,000","S$7,000–S$14,000","S$14,000–S$35,000","S$35,000+"]},
+ AE:{currency:"AED",ranges:["Under AED 11,000","AED 11,000–18,000","AED 18,000–37,000","AED 37,000–92,000","AED 92,000+"]},
+ OTHER:{currency:"USD",ranges:["Under $3,000","$3,000–$5,000","$5,000–$10,000","$10,000–$25,000","$25,000+"]}
+};
+function renderBudgets(){const m=markets[country.value]||markets.OTHER;budget.replaceChildren();[...m.ranges,"Not running ads yet","Not sure / prefer to discuss"].forEach(text=>{const opt=document.createElement("option");opt.value=text;opt.textContent=text;budget.append(opt);});}
+const localeCountry=(navigator.language||"").split("-")[1]?.toUpperCase();
+if(localeCountry&&markets[localeCountry])country.value=localeCountry;
+renderBudgets();country.addEventListener("change",renderBudgets);
+
+// Form front-end is ready. Connect Formspree, HubSpot, GoHighLevel or another CRM endpoint before publishing.
+const LEAD_FORM_ENDPOINT=""; // Add your secure form endpoint here.
+document.querySelector("#leadForm").addEventListener("submit",async e=>{
+ e.preventDefault();const form=e.currentTarget,note=document.querySelector("#formNote");
+ if(!LEAD_FORM_ENDPOINT){note.textContent="Thanks — the form is designed, but submissions are not connected yet. We'll connect your lead inbox or CRM before the website goes live.";note.classList.add("notice");return;}
+ const submit=form.querySelector("button[type=submit]");submit.disabled=true;submit.textContent="Sending…";
+ try{const response=await fetch(LEAD_FORM_ENDPOINT,{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}});if(!response.ok)throw new Error("Submission failed");form.reset();renderBudgets();note.textContent="Thanks — your enquiry has been sent. We'll be in touch.";note.classList.add("notice");}
+ catch(err){note.textContent="We couldn't send your enquiry right now. Please try again or contact us directly.";note.classList.add("notice");}
+ finally{submit.disabled=false;submit.innerHTML='Request my review <b>↗</b>';}
+});
+
+
+const clientCopy={
+ phulkari:"An e-commerce client project. More detail and approved work examples can be added here.",
+ lux:"An Australia-based client project. More detail and approved work examples can be added here.",
+ bitronix:"A B2B technology client project. More detail and approved work examples can be added here."
+};
+document.querySelectorAll(".client-name").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".client-name").forEach(item=>item.classList.remove("active"));
+ button.classList.add("active");
+ document.querySelector("#clientDescription").textContent=clientCopy[button.dataset.client];
+ document.querySelector(".client-index").textContent=button.querySelector("span").textContent+" / SELECTED WORK";
+}));
+const journeyCopy=[
+ ["01 / THE FIRST MOVE","Earn the right attention.","Put the offer in front of the people most likely to care — across paid social and paid search."],
+ ["02 / MAKE IT MATTER","Give people a reason to care.","Connect the ad, creative and offer so the message feels relevant from first glance to first click."],
+ ["03 / MAKE THE CLICK COUNT","Make the next step obvious.","Align the landing page with the promise in the ad. Remove friction, build trust and make action easy."],
+ ["04 / KEEP GETTING BETTER","Turn learning into the next move.","Use campaign and conversion signals to decide what to test, what to improve and where to invest next."]
+];
+document.querySelectorAll(".journey-node").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".journey-node").forEach(item=>item.classList.remove("active"));
+ button.classList.add("active");
+ const copy=journeyCopy[Number(button.dataset.step)];
+ document.querySelector("#journeyNumber").textContent=copy[0];
+ document.querySelector("#journeyTitle").textContent=copy[1];
+ document.querySelector("#journeyText").textContent=copy[2];
+}));
+
+
+const diagnosticMap = {
+ "Clicks are coming in, but leads or sales are low": {
+  title:"Review the journey after the click.",
+  text:"Start with message match, offer clarity, mobile usability, trust signals, form friction and conversion tracking.",
+  service:"CRO audit / landing page optimisation"
+ },
+ "Lead quality is low or inconsistent": {
+  title:"Check who the campaign is attracting.",
+  text:"Review targeting and search intent, ad promises, qualification questions, landing-page expectations and lead follow-up.",
+  service:"Paid media + CRO"
+ },
+ "Ad costs are rising or performance is inconsistent": {
+  title:"Find what is driving the change.",
+  text:"Look at audience saturation, creative fatigue, search-term quality, bidding, budget allocation and conversion-rate movement.",
+  service:"Meta Ads"
+ },
+ "I need to launch or scale paid advertising": {
+  title:"Build the foundations before scaling.",
+  text:"Clarify the offer, audience, channel mix, tracking, landing page and measurement plan before increasing spend.",
+  service:"Not sure yet"
+ }
+};
+let selectedIssue = "Clicks are coming in, but leads or sales are low";
+document.querySelectorAll(".diagnostic-option").forEach(button => {
+ button.addEventListener("click", () => {
+  selectedIssue = button.dataset.issue;
+  document.querySelectorAll(".diagnostic-option").forEach(item => item.classList.remove("active"));
+  button.classList.add("active");
+  const result = diagnosticMap[selectedIssue];
+  document.querySelector("#diagnosticTitle").textContent = result.title;
+  document.querySelector("#diagnosticText").textContent = result.text;
+ });
+});
+document.querySelector("#diagnosticCta").addEventListener("click", () => {
+ const serviceSelect = document.querySelector('#leadForm select[name="service"]');
+ const message = document.querySelector('#leadForm textarea[name="message"]');
+ serviceSelect.value = diagnosticMap[selectedIssue].service;
+ message.value = "My current challenge: " + selectedIssue + ".";
+});
+
+</script>
+
+<script>
+(function(){
+ const root=document.querySelector('.proof-carousel');
+ if(!root)return;
+ const slides=[...root.querySelectorAll('.proof-slide')];
+ const dots=[...root.querySelectorAll('.proof-dot')];
+ const count=root.querySelector('.proof-count');
+ let current=0;
+ function show(index){
+  current=(index+slides.length)%slides.length;
+  slides.forEach((el,i)=>el.classList.toggle('active',i===current));
+  dots.forEach((el,i)=>{el.classList.toggle('active',i===current);el.setAttribute('aria-selected',i===current?'true':'false');});
+  count.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+ }
+ root.querySelector('[data-proof-prev]').addEventListener('click',()=>show(current-1));
+ root.querySelector('[data-proof-next]').addEventListener('click',()=>show(current+1));
+ dots.forEach((dot,i)=>dot.addEventListener('click',()=>show(i)));
+})();
+</script>
+
+</body></html>
