@@ -620,7 +620,7 @@ body{background:var(--bg);color:var(--ink)}
  <div class="form-row"><label>What do you need help with? *<select name="service" required><option value="">Choose a service</option><option>Meta Ads</option><option>Google Ads / PPC</option><option>CRO audit / landing page optimisation</option><option>Paid media + CRO</option><option>Not sure yet</option></select></label><label>Monthly ad budget <select name="budget" id="budget"></select></label></div>
  <label>Anything else we should know?<textarea name="message" rows="3" placeholder="What is happening with your campaigns or website? What would you like to improve?"></textarea></label>
  <label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted by M.A.P. about my enquiry.</span></label>
- <button class="button primary submit" type="submit">Request my review <b>↗</b></button><p class="form-note" id="formNote">Your details will only be used to respond to your enquiry. Form delivery needs to be connected before launch.</p>
+ <button class="button primary submit" type="submit">Request my review <b>↗</b></button><p class="form-note" id="formNote">Your details will only be used to respond to your enquiry. We'll be in touch soon.</p>
 </form></div></section>
 </main>
 <a class="mobile-convert" href="#contact">Request a media review <span>↗</span></a>
@@ -656,7 +656,7 @@ if(localeCountry&&markets[localeCountry])country.value=localeCountry;
 renderBudgets();country.addEventListener("change",renderBudgets);
 
 // Form front-end is ready. Connect Formspree, HubSpot, GoHighLevel or another CRM endpoint before publishing.
-const LEAD_FORM_ENDPOINT=""; // Add your secure form endpoint here.
+const LEAD_FORM_ENDPOINT="https://formspree.io/f/xjyrbgpd"; // Add your secure form endpoint here.
 document.querySelector("#leadForm").addEventListener("submit",async e=>{
  e.preventDefault();const form=e.currentTarget,note=document.querySelector("#formNote");
  if(!LEAD_FORM_ENDPOINT){note.textContent="Thanks — the form is designed, but submissions are not connected yet. We'll connect your lead inbox or CRM before the website goes live.";note.classList.add("notice");return;}
