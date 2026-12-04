@@ -261,8 +261,31 @@ footer .logo{color:var(--ink)}
 
 /* CRO-first conversion system / accessible high-contrast colour correction */
 :root{--bg:#fffefa;--panel:#fffefa;--panel2:#fff6c9;--ink:#171717;--muted:#514c49;--line:#17171735;--accent:#087d91;--orange:#b51262;--blue:#087d91;color-scheme:light}
-html[data-theme="light"],html[data-theme="dark"]{--bg:#fffefa;--panel:#fffefa;--panel2:#fff6c9;--ink:#171717;--muted:#514c49;--line:#17171735;--accent:#087d91;--orange:#b51262;--blue:#087d91;color-scheme:light}
-body{background:var(--bg);color:var(--ink)}
+html[data-theme="light"] {
+  --bg: #fffefa;
+  --panel: #fffefa;
+  --panel2: #fff6c9;
+  --ink: #171717;
+  --muted: #514c49;
+  --line: #17171735;
+  --accent: #087d91;
+  --orange: #b51262;
+  --blue: #087d91;
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --bg: #171717;
+  --panel: #222222;
+  --panel2: #303030;
+  --ink: #fffefa;
+  --muted: #c4c0ba;
+  --line: #ffffff35;
+  --accent: #18b8d2;
+  --orange: #ed168b;
+  --blue: #18b8d2;
+  color-scheme: dark;
+}body{background:var(--bg);color:var(--ink)}
 /* Yellow is for fills, highlights and underlines — never small text on white. */
 .hero h1 em,.section-heading h2 em,.contact-copy h2 em,.cro-intro h2 em{color:var(--orange)!important}
 .metric b,.journey-node.active b,.funnel-row strong,.process-grid article small{color:var(--orange)!important}
@@ -301,7 +324,7 @@ body{background:var(--bg);color:var(--ink)}
 .diagnostic-result a{font-weight:800;color:var(--orange);text-decoration:underline;text-underline-offset:4px}
 .form-note{line-height:1.5}
 .lead-form .submit{width:100%;justify-content:center;min-height:54px;font-weight:800}
-.lead-form .form-note{font-size:11px;color:#514c49}
+.lead-form .form-note{font-size:11px;color:var(--muted)}
 .site-header .logo small{color:var(--ink)}
 .mobile-convert{display:none}
 @media(max-width:760px){
@@ -440,6 +463,255 @@ body{background:var(--bg);color:var(--ink)}
   .contact-section {
     padding-top: 54px !important;
     padding-bottom: 54px !important;
+  }
+}
+/* FIX SECTION SPACING */
+.section {
+  padding-top: 72px !important;
+  padding-bottom: 72px !important;
+}
+
+.dark-band,
+.cro-section,
+.proof-band,
+.contact-section {
+  padding-top: 72px !important;
+  padding-bottom: 72px !important;
+}
+
+@media (max-width: 700px) {
+  .section,
+  .dark-band,
+  .cro-section,
+  .proof-band,
+  .contact-section {
+    padding-top: 48px !important;
+    padding-bottom: 48px !important;
+  }
+}
+/* =================================
+   M.A.P. — COMPLETE DARK MODE FIX
+================================= */
+
+html[data-theme="dark"] body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Header and navigation */
+html[data-theme="dark"] .site-header {
+  background: #171717ed;
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .theme-toggle {
+  background: var(--panel);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+/* Hero section */
+html[data-theme="dark"] .hero-lead,
+html[data-theme="dark"] .metric-intro p,
+html[data-theme="dark"] .metric-note,
+html[data-theme="dark"] .service-card p,
+html[data-theme="dark"] .service-card li {
+  color: var(--muted);
+}
+
+/* Creative visual */
+html[data-theme="dark"] .creative-stage,
+html[data-theme="dark"] .client-strip {
+  background: var(--panel);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .note-meta {
+  background: #263d42;
+  color: #fffefa;
+}
+
+html[data-theme="dark"] .note-search {
+  background: #402536;
+  color: #fffefa;
+  border-color: var(--orange);
+}
+
+/* Service cards and illustrations */
+html[data-theme="dark"] .vector-meta,
+html[data-theme="dark"] .google-vector,
+html[data-theme="dark"] .cro-vector,
+html[data-theme="dark"] .funnel-panel {
+  background: var(--panel) !important;
+  color: var(--ink);
+  border-color: var(--line) !important;
+}
+
+html[data-theme="dark"] .funnel-row {
+  color: var(--ink);
+  border-color: var(--line) !important;
+}
+
+html[data-theme="dark"] .searchbar,
+html[data-theme="dark"] .search-result {
+  background: var(--panel2);
+  color: var(--ink);
+}
+
+/* CRO and diagnostic section */
+html[data-theme="dark"] .diagnostic-option {
+  background: var(--panel);
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow: 3px 3px 0 #00000055;
+}
+
+html[data-theme="dark"] .diagnostic-option b {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .diagnostic-option.active {
+  background: #303030;
+  border-color: var(--accent);
+  box-shadow: 4px 4px 0 var(--orange);
+}
+
+html[data-theme="dark"] .diagnostic-result {
+  background: #263d42;
+  color: var(--ink);
+  border-color: var(--accent);
+}
+
+html[data-theme="dark"] .diagnostic-result p {
+  color: #e5e5e5;
+}
+
+/* Journey and process */
+html[data-theme="dark"] .journey,
+html[data-theme="dark"] .journey-node,
+html[data-theme="dark"] .process-grid article,
+html[data-theme="dark"] .insight {
+  border-color: var(--line) !important;
+}
+
+html[data-theme="dark"] .journey-detail,
+html[data-theme="dark"] .process-grid article {
+  color: var(--ink);
+}
+
+/* Proof section */
+html[data-theme="dark"] .proof-band {
+  background: #263d42 !important;
+  color: #fffefa !important;
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .proof-band .eyebrow,
+html[data-theme="dark"] .proof-band p,
+html[data-theme="dark"] .proof-band .proof-stats span {
+  color: #fffefa !important;
+}
+
+/* FAQ */
+html[data-theme="dark"] .faq details {
+  border-color: var(--line) !important;
+}
+
+html[data-theme="dark"] .faq summary {
+  color: var(--ink);
+}
+
+/* Contact section */
+html[data-theme="dark"] .contact-section {
+  background: #252525 !important;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .lead-form {
+  background: var(--panel) !important;
+  color: var(--ink);
+  border-color: var(--line) !important;
+  box-shadow: 7px 7px 0 #00000066;
+}
+
+html[data-theme="dark"] .lead-form input,
+html[data-theme="dark"] .lead-form select,
+html[data-theme="dark"] .lead-form textarea {
+  background: #303030 !important;
+  color: var(--ink) !important;
+  border-color: var(--line) !important;
+}
+
+html[data-theme="dark"] .lead-form input::placeholder,
+html[data-theme="dark"] .lead-form textarea::placeholder {
+  color: #aaa49e;
+}
+
+html[data-theme="dark"] .lead-form option {
+  background: #222;
+  color: #fffefa;
+}
+
+html[data-theme="dark"] .lead-form label,
+html[data-theme="dark"] .form-heading,
+html[data-theme="dark"] .form-note {
+  color: var(--ink);
+}
+
+/* Footer */
+html[data-theme="dark"] footer {
+  background: var(--bg);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+/* Shared borders and text */
+html[data-theme="dark"] .metrics,
+html[data-theme="dark"] .journey,
+html[data-theme="dark"] .client-names {
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .client-name {
+  color: var(--muted);
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .client-name.active,
+html[data-theme="dark"] .client-name:hover {
+  color: var(--orange);
+}
+
+html[data-theme="dark"] .hero-proof {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+/* Preserve brand accents */
+html[data-theme="dark"] .primary,
+html[data-theme="dark"] .button.primary,
+html[data-theme="dark"] .nav-cta,
+html[data-theme="dark"] .mobile-convert {
+  background: var(--orange) !important;
+  color: #fff !important;
+}
+
+html[data-theme="dark"] .cro-callout {
+  background: #303030 !important;
+  color: var(--ink) !important;
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .cro-callout a {
+  color: var(--accent) !important;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  html[data-theme="dark"] nav {
+    background: var(--panel);
+    color: var(--ink);
   }
 }
 </style>
@@ -606,7 +878,7 @@ body{background:var(--bg);color:var(--ink)}
  <details><summary>What is a CRO audit?</summary><p>A structured review of your landing page and conversion journey. We identify issues that may be reducing enquiries or sales and provide prioritised recommendations.</p></details>
  <details><summary>Do I need to be running ads already?</summary><p>No. We can discuss a new campaign setup or review an existing account and website.</p></details>
  <details><summary>Can you guarantee a specific ROAS?</summary><p>No responsible agency can guarantee a fixed return. Performance depends on factors including the offer, market, pricing, competition, budget, website and sales process.</p></details>
- <details><summary>What happens after I submit the form?</summary><p>Share your details and preferred callback window. Once the form is connected to our lead inbox or CRM, our team can review your enquiry and contact you.</p></details>
+ <details>   <summary>What happens after I submit the form?</summary>   <p>Once you submit the form, your enquiry will reach our team. We'll review your requirements and get in touch to discuss the next steps.</p> </details>
  <details><summary>Can you audit my landing page without taking over my ads?</summary><p>Yes. A CRO audit can be a focused standalone engagement, even if another team manages your media.</p></details>
 </div></section>
 <section class="contact-section" id="contact"><div class="shell contact-grid"><div class="contact-copy"><div class="eyebrow">07 / LET'S TALK ABOUT GROWTH</div><h2>Let's find your<br><em>next move.</em></h2><p>Tell us what you are trying to improve. We will review your enquiry and get in touch to discuss the most useful next step.</p><div class="contact-aside"><span>◉</span><div><b>A real conversation. No pressure.</b><small>Share your details and we'll arrange a call.</small></div></div></div>
@@ -628,8 +900,18 @@ body{background:var(--bg);color:var(--ink)}
 <script>
 const root=document.documentElement;
 const themeButton=document.querySelector("#themeToggle");
-function setTheme(theme){root.dataset.theme=theme;const light=theme==="light";themeButton.querySelector(".theme-icon").textContent=light?"☾":"☼";themeButton.querySelector(".theme-label").textContent="Light theme";themeButton.setAttribute("aria-label",light?"Switch to dark theme":"Switch to light theme");}
-themeButton.addEventListener("click",()=>setTheme(root.dataset.theme==="dark"?"light":"dark"));
+function setTheme(theme) {
+  root.dataset.theme = theme;
+  const light = theme === "light";
+
+  themeButton.querySelector(".theme-icon").textContent = light ? "☾" : "☼";
+  themeButton.querySelector(".theme-label").textContent = light ? "Dark mode" : "Light mode";
+
+  themeButton.setAttribute(
+    "aria-label",
+    light ? "Switch to dark mode" : "Switch to light mode"
+  );
+}themeButton.addEventListener("click",()=>setTheme(root.dataset.theme==="dark"?"light":"dark"));
 const menuButton=document.querySelector("#menuToggle"),nav=document.querySelector("#nav");
 menuButton.addEventListener("click",()=>{nav.classList.toggle("open");menuButton.setAttribute("aria-label",nav.classList.contains("open")?"Close menu":"Open menu");});
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
@@ -655,7 +937,7 @@ const localeCountry=(navigator.language||"").split("-")[1]?.toUpperCase();
 if(localeCountry&&markets[localeCountry])country.value=localeCountry;
 renderBudgets();country.addEventListener("change",renderBudgets);
 
-// Form front-end is ready. Connect Formspree, HubSpot, GoHighLevel or another CRM endpoint before publishing.
+// Form submissions are connected through Formspree.
 const LEAD_FORM_ENDPOINT="https://formspree.io/f/xjyrbgpd"; // Add your secure form endpoint here.
 document.querySelector("#leadForm").addEventListener("submit",async e=>{
  e.preventDefault();const form=e.currentTarget,note=document.querySelector("#formNote");
