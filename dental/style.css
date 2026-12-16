@@ -584,3 +584,41 @@ footer .map-mark{width:34px;height:34px}
 .treatment-group li:before{content:"↗";position:absolute;left:0;color:var(--accent);font-size:10px}
 @media(max-width:850px){.treatment-list-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.treatment-list-grid{grid-template-columns:1fr}.treatment-offerings{margin-top:38px;padding-top:27px}}
+
+
+/* FAQ and contact spacing refinement */
+#faq.section {
+  padding-top: 78px;
+  padding-bottom: 58px;
+}
+#faq .faq {
+  align-items: start;
+  gap: 8%;
+}
+#faq .faq .section-heading {
+  align-self: start;
+}
+#faq .faq .section-heading h2 {
+  margin-top: 20px;
+}
+#faq .dental-faq {
+  margin-top: 0;
+}
+.dental-contact {
+  padding-top: 68px;
+}
+@media (max-width: 700px) {
+  #faq.section {
+    padding-top: 58px;
+    padding-bottom: 42px;
+  }
+  #faq .faq {
+    gap: 28px;
+  }
+  #faq .faq .section-heading h2 {
+    margin-top: 14px;
+  }
+  .dental-contact {
+    padding-top: 54px;
+  }
+}
